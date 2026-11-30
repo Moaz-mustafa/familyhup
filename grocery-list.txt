@@ -2,3 +2,5 @@ milk
 egg
 rice 
 chicken 
+orange juice 
+coffee 
